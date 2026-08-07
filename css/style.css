@@ -527,6 +527,33 @@ footer.site-footer ul { list-style: none; padding: 0; margin: 0; display: grid; 
   .nav-actions .phone-cta span.full { display: none; }
 }
 
+.faq-item {
+  border-bottom: 1px solid rgba(20,49,59,0.12);
+  padding: 20px 0;
+}
+.faq-item summary {
+  cursor: pointer;
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--marine-deep);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: "+";
+  font-size: 1.5rem;
+  color: var(--rope);
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+.faq-item[open] summary::after { transform: rotate(45deg); }
+.faq-item p { margin-top: 12px; }
+
 @media (max-width: 780px) {
   .menu-toggle { display: inline-flex; align-items: center; justify-content: center; }
   nav.main-nav {
